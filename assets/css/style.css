@@ -288,3 +288,24 @@ button:focus-visible {
     outline: 2px solid #38BDF8;
     outline-offset: 4px;
 }
+
+/* =========================================
+   9. Light Theme
+========================================= */
+
+html[data-theme="light"] {
+    color-scheme: light;
+
+    --color-primary: #2563EB;
+    --color-primary-hover: #1D4ED8;
+
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-hover: #E2E8F0;
+
+    --color-heading: #0F172A;
+    --color-text: #334155;
+    --color-muted: #64748B;
+
+    --color-border: #CBD5E1;
+}
