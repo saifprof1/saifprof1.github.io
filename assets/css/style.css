@@ -371,3 +371,52 @@ html[data-theme="light"] {
 .about-content p + p {
     margin-top: 18px;
 }
+
+/* =========================================
+   11. Technical Skills Section
+========================================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 24px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-medium);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        background-color var(--transition);
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-primary);
+}
+
+.skill-card h3 {
+    color: var(--color-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.skill-card span {
+    width: fit-content;
+    padding: 4px 12px;
+
+    background-color: var(--color-surface-hover);
+    color: var(--color-primary);
+
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
