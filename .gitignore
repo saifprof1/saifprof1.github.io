@@ -1,0 +1,36 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Environment and Secret Files
+.env
+.env.*
+!.env.example
+
+# Private Keys and Certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backup Files
+*.bak
+*.old
+*.orig
+
+# Build and Cache Files
+.cache/
+dist/
+build/
