@@ -624,3 +624,53 @@ html[data-theme="light"] {
     outline: 3px solid var(--color-primary);
     outline-offset: 4px;
 }
+
+
+/* =========================================
+   15. Website Footer
+========================================= */
+
+.site-footer {
+    padding: 35px 0;
+    margin-top: 60px;
+
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+
+    text-align: center;
+}
+
+.footer-copyright {
+    color: var(--color-heading);
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 18px;
+}
+
+.footer-links a {
+    color: var(--color-text);
+    font-size: 0.95rem;
+    transition: color var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--color-primary);
+}
+
+.footer-credit {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+.site-footer a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
